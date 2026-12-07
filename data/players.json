@@ -1,0 +1,2823 @@
+[
+  {
+    "id": "p001",
+    "name": "Virat Kohli",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p001.jpg",
+    "stats": {
+      "matches": 252,
+      "runs": 8004,
+      "average": 38.67,
+      "strikeRate": 131.97,
+      "note": "All-time IPL top scorer"
+    }
+  },
+  {
+    "id": "p002",
+    "name": "Rohit Sharma",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p002.jpg",
+    "stats": {
+      "matches": 257,
+      "runs": 6628,
+      "average": 29.72,
+      "strikeRate": 131.14,
+      "note": "5-time IPL winning captain"
+    }
+  },
+  {
+    "id": "p003",
+    "name": "Jasprit Bumrah",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p003.jpg",
+    "stats": {
+      "matches": 133,
+      "wickets": 165,
+      "economy": 7.3,
+      "best": "5/10",
+      "note": "Premier death-over pace spearhead"
+    }
+  },
+  {
+    "id": "p004",
+    "name": "Rashid Khan",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p004.jpg",
+    "stats": {
+      "matches": 121,
+      "wickets": 149,
+      "economy": 6.82,
+      "best": "4/24",
+      "note": "World-class T20 leg-spinner"
+    }
+  },
+  {
+    "id": "p005",
+    "name": "Rishabh Pant",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p005.jpg",
+    "stats": {
+      "matches": 111,
+      "runs": 3284,
+      "average": 35.31,
+      "strikeRate": 148.93,
+      "note": "Explosive keeper-captain"
+    }
+  },
+  {
+    "id": "p006",
+    "name": "Shreyas Iyer",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p006.jpg",
+    "stats": {
+      "matches": 115,
+      "runs": 3127,
+      "average": 32.24,
+      "strikeRate": 127.48,
+      "note": "IPL 2024 winning skipper"
+    }
+  },
+  {
+    "id": "p007",
+    "name": "Jos Buttler",
+    "role": "WK",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p007.jpg",
+    "stats": {
+      "matches": 107,
+      "runs": 3582,
+      "average": 38.11,
+      "strikeRate": 147.53,
+      "note": "7 IPL centuries"
+    }
+  },
+  {
+    "id": "p008",
+    "name": "Mitchell Starc",
+    "role": "BOWL",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p008.jpg",
+    "stats": {
+      "matches": 41,
+      "wickets": 51,
+      "economy": 8.21,
+      "best": "4/15",
+      "note": "Left-arm express pace"
+    }
+  },
+  {
+    "id": "p009",
+    "name": "Pat Cummins",
+    "role": "BOWL",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p009.jpg",
+    "stats": {
+      "matches": 58,
+      "wickets": 63,
+      "economy": 8.75,
+      "best": "4/34",
+      "note": "Championship-winning Aussie skipper"
+    }
+  },
+  {
+    "id": "p010",
+    "name": "Hardik Pandya",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p010.jpg",
+    "stats": {
+      "matches": 137,
+      "runs": 2525,
+      "strikeRate": 145.62,
+      "wickets": 64,
+      "economy": 9.06,
+      "note": "Clutch pace all-rounder"
+    }
+  },
+  {
+    "id": "p011",
+    "name": "KL Rahul",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p011.svg",
+    "stats": {
+      "matches": 132,
+      "runs": 4683,
+      "average": 45.47,
+      "strikeRate": 134.61,
+      "note": "Consistent top-order anchor"
+    }
+  },
+  {
+    "id": "p012",
+    "name": "Suryakumar Yadav",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p012.jpg",
+    "stats": {
+      "matches": 150,
+      "runs": 3594,
+      "average": 32.38,
+      "strikeRate": 145.32,
+      "note": "360-degree T20 batter"
+    }
+  },
+  {
+    "id": "p013",
+    "name": "Kagiso Rabada",
+    "role": "BOWL",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p013.jpg",
+    "stats": {
+      "matches": 80,
+      "wickets": 117,
+      "economy": 8.48,
+      "best": "4/21",
+      "note": "Purple Cap winner"
+    }
+  },
+  {
+    "id": "p014",
+    "name": "Arshdeep Singh",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p014.jpg",
+    "stats": {
+      "matches": 65,
+      "wickets": 76,
+      "economy": 9.03,
+      "best": "5/32",
+      "note": "Left-arm swing & yorker specialist"
+    }
+  },
+  {
+    "id": "p015",
+    "name": "Liam Livingstone",
+    "role": "AR",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p015.svg",
+    "stats": {
+      "matches": 39,
+      "runs": 939,
+      "strikeRate": 162.46,
+      "wickets": 11,
+      "economy": 8.85,
+      "note": "Power hitter & dual spin"
+    }
+  },
+  {
+    "id": "p016",
+    "name": "Yuzvendra Chahal",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p016.jpg",
+    "stats": {
+      "matches": 160,
+      "wickets": 205,
+      "economy": 7.84,
+      "best": "5/40",
+      "note": "All-time highest IPL wicket-taker"
+    }
+  },
+  {
+    "id": "p017",
+    "name": "Mohammed Shami",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p017.jpg",
+    "stats": {
+      "matches": 110,
+      "wickets": 127,
+      "economy": 8.44,
+      "best": "4/11",
+      "note": "Seam movement specialist"
+    }
+  },
+  {
+    "id": "p018",
+    "name": "Mohammed Siraj",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p018.jpg",
+    "stats": {
+      "matches": 93,
+      "wickets": 93,
+      "economy": 8.65,
+      "best": "4/21",
+      "note": "Powerplay wicket-taker"
+    }
+  },
+  {
+    "id": "p019",
+    "name": "Ravindra Jadeja",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p019.jpg",
+    "stats": {
+      "matches": 240,
+      "runs": 2959,
+      "strikeRate": 129.72,
+      "wickets": 160,
+      "economy": 7.62,
+      "note": "3D superstar & elite fielder"
+    }
+  },
+  {
+    "id": "p020",
+    "name": "Andre Russell",
+    "role": "AR",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "M2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p020.jpg",
+    "stats": {
+      "matches": 127,
+      "runs": 2484,
+      "strikeRate": 174.93,
+      "wickets": 115,
+      "economy": 9.31,
+      "note": "Death-overs demolition"
+    }
+  },
+  {
+    "id": "p021",
+    "name": "Shubman Gill",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p021.svg",
+    "stats": {
+      "matches": 103,
+      "runs": 3216,
+      "average": 37.84,
+      "strikeRate": 135.69
+    }
+  },
+  {
+    "id": "p022",
+    "name": "Yashasvi Jaiswal",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p022.jpg",
+    "stats": {
+      "matches": 53,
+      "runs": 1607,
+      "average": 32.14,
+      "strikeRate": 150.61
+    }
+  },
+  {
+    "id": "p023",
+    "name": "Ruturaj Gaikwad",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p023.jpg",
+    "stats": {
+      "matches": 66,
+      "runs": 2380,
+      "average": 41.75,
+      "strikeRate": 136.86
+    }
+  },
+  {
+    "id": "p024",
+    "name": "Travis Head",
+    "role": "BAT",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p024.jpg",
+    "stats": {
+      "matches": 25,
+      "runs": 772,
+      "average": 36.76,
+      "strikeRate": 173.87
+    }
+  },
+  {
+    "id": "p025",
+    "name": "Faf du Plessis",
+    "role": "BAT",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p025.jpg",
+    "stats": {
+      "matches": 145,
+      "runs": 4571,
+      "average": 35.99,
+      "strikeRate": 136.37
+    }
+  },
+  {
+    "id": "p026",
+    "name": "David Miller",
+    "role": "BAT",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p026.png",
+    "stats": {
+      "matches": 130,
+      "runs": 2924,
+      "average": 36.55,
+      "strikeRate": 139.24
+    }
+  },
+  {
+    "id": "p027",
+    "name": "Devon Conway",
+    "role": "BAT",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p027.svg",
+    "stats": {
+      "matches": 23,
+      "runs": 924,
+      "average": 48.63,
+      "strikeRate": 141.28
+    }
+  },
+  {
+    "id": "p028",
+    "name": "Jake Fraser-McGurk",
+    "role": "BAT",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p028.jpg",
+    "stats": {
+      "matches": 9,
+      "runs": 330,
+      "average": 36.67,
+      "strikeRate": 234.04
+    }
+  },
+  {
+    "id": "p029",
+    "name": "Harry Brook",
+    "role": "BAT",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p029.jpg",
+    "stats": {
+      "matches": 11,
+      "runs": 190,
+      "average": 21.11,
+      "strikeRate": 123.38
+    }
+  },
+  {
+    "id": "p030",
+    "name": "Aiden Markram",
+    "role": "BAT",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p030.png",
+    "stats": {
+      "matches": 44,
+      "runs": 995,
+      "average": 30.15,
+      "strikeRate": 129.73
+    }
+  },
+  {
+    "id": "p031",
+    "name": "Rinku Singh",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p031.jpg",
+    "stats": {
+      "matches": 46,
+      "runs": 893,
+      "average": 30.79,
+      "strikeRate": 143.34
+    }
+  },
+  {
+    "id": "p032",
+    "name": "Tilak Varma",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "BA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p032.png",
+    "stats": {
+      "matches": 38,
+      "runs": 1156,
+      "average": 39.86,
+      "strikeRate": 146.33
+    }
+  },
+  {
+    "id": "p033",
+    "name": "Rahul Tripathi",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p033.jpg",
+    "stats": {
+      "matches": 95,
+      "runs": 2236,
+      "average": 26.94,
+      "strikeRate": 139.31
+    }
+  },
+  {
+    "id": "p034",
+    "name": "Ajinkya Rahane",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p034.svg",
+    "stats": {
+      "matches": 185,
+      "runs": 4642,
+      "average": 30.14,
+      "strikeRate": 123.42
+    }
+  },
+  {
+    "id": "p035",
+    "name": "Prithvi Shaw",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p035.png",
+    "stats": {
+      "matches": 79,
+      "runs": 1892,
+      "average": 23.95,
+      "strikeRate": 147.47
+    }
+  },
+  {
+    "id": "p036",
+    "name": "Mayank Agarwal",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p036.jpg",
+    "stats": {
+      "matches": 127,
+      "runs": 2661,
+      "average": 22.74,
+      "strikeRate": 133.05
+    }
+  },
+  {
+    "id": "p037",
+    "name": "Devdutt Padikkal",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p037.jpg",
+    "stats": {
+      "matches": 64,
+      "runs": 1559,
+      "average": 25.15,
+      "strikeRate": 123.63
+    }
+  },
+  {
+    "id": "p038",
+    "name": "Sai Sudharsan",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "BA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p038.png",
+    "stats": {
+      "matches": 25,
+      "runs": 1034,
+      "average": 47,
+      "strikeRate": 139.17
+    }
+  },
+  {
+    "id": "p039",
+    "name": "Rajat Patidar",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "BA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p039.jpg",
+    "stats": {
+      "matches": 27,
+      "runs": 799,
+      "average": 34.74,
+      "strikeRate": 158.85
+    }
+  },
+  {
+    "id": "p040",
+    "name": "Shimron Hetmyer",
+    "role": "BAT",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "BA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p040.jpg",
+    "stats": {
+      "matches": 72,
+      "runs": 1243,
+      "average": 31.87,
+      "strikeRate": 153.08
+    }
+  },
+  {
+    "id": "p041",
+    "name": "Tristan Stubbs",
+    "role": "BAT",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "BA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p041.svg",
+    "stats": {
+      "matches": 18,
+      "runs": 405,
+      "average": 40.5,
+      "strikeRate": 174.57
+    }
+  },
+  {
+    "id": "p042",
+    "name": "Rovman Powell",
+    "role": "BAT",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "BA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p042.svg",
+    "stats": {
+      "matches": 27,
+      "runs": 360,
+      "average": 20,
+      "strikeRate": 147.54
+    }
+  },
+  {
+    "id": "p043",
+    "name": "Kane Williamson",
+    "role": "BAT",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p043.jpg",
+    "stats": {
+      "matches": 79,
+      "runs": 2128,
+      "average": 35.47,
+      "strikeRate": 125.62
+    }
+  },
+  {
+    "id": "p044",
+    "name": "Steve Smith",
+    "role": "BAT",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "BA2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p044.jpg",
+    "stats": {
+      "matches": 103,
+      "runs": 2485,
+      "average": 34.51,
+      "strikeRate": 128.09
+    }
+  },
+  {
+    "id": "p045",
+    "name": "Venkatesh Iyer",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p045.png",
+    "stats": {
+      "matches": 51,
+      "runs": 1326,
+      "strikeRate": 137.13,
+      "wickets": 3,
+      "economy": 9.75
+    }
+  },
+  {
+    "id": "p046",
+    "name": "Marcus Stoinis",
+    "role": "AR",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p046.jpg",
+    "stats": {
+      "matches": 96,
+      "runs": 1866,
+      "strikeRate": 142.01,
+      "wickets": 43,
+      "economy": 9.48
+    }
+  },
+  {
+    "id": "p047",
+    "name": "Glenn Maxwell",
+    "role": "AR",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p047.jpg",
+    "stats": {
+      "matches": 134,
+      "runs": 2771,
+      "strikeRate": 156.73,
+      "wickets": 37,
+      "economy": 8.27
+    }
+  },
+  {
+    "id": "p048",
+    "name": "Mitchell Marsh",
+    "role": "AR",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p048.jpg",
+    "stats": {
+      "matches": 42,
+      "runs": 665,
+      "strikeRate": 132.47,
+      "wickets": 37,
+      "economy": 8.51
+    }
+  },
+  {
+    "id": "p049",
+    "name": "Rachin Ravindra",
+    "role": "AR",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p049.jpg",
+    "stats": {
+      "matches": 10,
+      "runs": 222,
+      "strikeRate": 160.87,
+      "wickets": 0,
+      "economy": 7.67
+    }
+  },
+  {
+    "id": "p050",
+    "name": "Ravichandran Ashwin",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p050.jpg",
+    "stats": {
+      "matches": 212,
+      "runs": 800,
+      "strikeRate": 118.17,
+      "wickets": 180,
+      "economy": 7.12
+    }
+  },
+  {
+    "id": "p051",
+    "name": "Axar Patel",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p051.jpg",
+    "stats": {
+      "matches": 150,
+      "runs": 1653,
+      "strikeRate": 130.88,
+      "wickets": 123,
+      "economy": 7.28
+    }
+  },
+  {
+    "id": "p052",
+    "name": "Sunil Narine",
+    "role": "AR",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p052.jpg",
+    "stats": {
+      "matches": 177,
+      "runs": 1534,
+      "strikeRate": 165.84,
+      "wickets": 180,
+      "economy": 6.73
+    }
+  },
+  {
+    "id": "p053",
+    "name": "Sam Curran",
+    "role": "AR",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p053.jpg",
+    "stats": {
+      "matches": 59,
+      "runs": 883,
+      "strikeRate": 136.48,
+      "wickets": 58,
+      "economy": 9.65
+    }
+  },
+  {
+    "id": "p054",
+    "name": "Washington Sundar",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p054.jpg",
+    "stats": {
+      "matches": 60,
+      "runs": 378,
+      "strikeRate": 116.31,
+      "wickets": 37,
+      "economy": 7.54
+    }
+  },
+  {
+    "id": "p055",
+    "name": "Krunal Pandya",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p055.svg",
+    "stats": {
+      "matches": 127,
+      "runs": 1647,
+      "strikeRate": 132.82,
+      "wickets": 76,
+      "economy": 7.36
+    }
+  },
+  {
+    "id": "p056",
+    "name": "Shivam Dube",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "AL1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p056.jpg",
+    "stats": {
+      "matches": 65,
+      "runs": 1502,
+      "strikeRate": 146.68,
+      "wickets": 5,
+      "economy": 9.81
+    }
+  },
+  {
+    "id": "p057",
+    "name": "Nitish Rana",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p057.jpg",
+    "stats": {
+      "matches": 107,
+      "runs": 2636,
+      "strikeRate": 135.04,
+      "wickets": 10,
+      "economy": 8.15
+    }
+  },
+  {
+    "id": "p058",
+    "name": "Harshal Patel",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p058.svg",
+    "stats": {
+      "matches": 106,
+      "runs": 256,
+      "strikeRate": 128,
+      "wickets": 135,
+      "economy": 8.74
+    }
+  },
+  {
+    "id": "p059",
+    "name": "Marco Jansen",
+    "role": "AR",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 125,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p059.jpg",
+    "stats": {
+      "matches": 21,
+      "runs": 66,
+      "strikeRate": 103.13,
+      "wickets": 20,
+      "economy": 9.52
+    }
+  },
+  {
+    "id": "p060",
+    "name": "Shardul Thakur",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p060.jpg",
+    "stats": {
+      "matches": 95,
+      "runs": 307,
+      "strikeRate": 138.91,
+      "wickets": 94,
+      "economy": 9.23
+    }
+  },
+  {
+    "id": "p061",
+    "name": "Deepak Hooda",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "AL2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p061.svg",
+    "stats": {
+      "matches": 118,
+      "runs": 1465,
+      "strikeRate": 129.42,
+      "wickets": 10,
+      "economy": 8.67
+    }
+  },
+  {
+    "id": "p062",
+    "name": "Will Jacks",
+    "role": "AR",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p062.jpg",
+    "stats": {
+      "matches": 8,
+      "runs": 230,
+      "strikeRate": 175.57,
+      "wickets": 2,
+      "economy": 9.89
+    }
+  },
+  {
+    "id": "p063",
+    "name": "Tim David",
+    "role": "AR",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p063.jpg",
+    "stats": {
+      "matches": 38,
+      "runs": 659,
+      "strikeRate": 170.28,
+      "wickets": 0
+    }
+  },
+  {
+    "id": "p064",
+    "name": "Moeen Ali",
+    "role": "AR",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p064.jpg",
+    "stats": {
+      "matches": 67,
+      "runs": 1162,
+      "strikeRate": 141.71,
+      "wickets": 35,
+      "economy": 7.05
+    }
+  },
+  {
+    "id": "p065",
+    "name": "Abhishek Sharma",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "AL2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p065.svg",
+    "stats": {
+      "matches": 63,
+      "runs": 1376,
+      "strikeRate": 155.13,
+      "wickets": 11,
+      "economy": 8.78
+    }
+  },
+  {
+    "id": "p066",
+    "name": "Riyan Parag",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "AL2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p066.svg",
+    "stats": {
+      "matches": 70,
+      "runs": 1173,
+      "strikeRate": 135.14,
+      "wickets": 4,
+      "economy": 10.22
+    }
+  },
+  {
+    "id": "p067",
+    "name": "Cameron Green",
+    "role": "AR",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p067.jpg",
+    "stats": {
+      "matches": 29,
+      "runs": 707,
+      "strikeRate": 153.7,
+      "wickets": 16,
+      "economy": 9.07
+    }
+  },
+  {
+    "id": "p068",
+    "name": "Ben Stokes",
+    "role": "AR",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "AL2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p068.jpg",
+    "stats": {
+      "matches": 45,
+      "runs": 935,
+      "strikeRate": 133.95,
+      "wickets": 28,
+      "economy": 8.64
+    }
+  },
+  {
+    "id": "p069",
+    "name": "Sanju Samson",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p069.jpg",
+    "stats": {
+      "matches": 168,
+      "runs": 4419,
+      "average": 30.69,
+      "strikeRate": 138.96
+    }
+  },
+  {
+    "id": "p070",
+    "name": "Ishan Kishan",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p070.jpg",
+    "stats": {
+      "matches": 105,
+      "runs": 2644,
+      "average": 28.43,
+      "strikeRate": 135.87
+    }
+  },
+  {
+    "id": "p071",
+    "name": "Phil Salt",
+    "role": "WK",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p071.jpg",
+    "stats": {
+      "matches": 21,
+      "runs": 653,
+      "average": 34.37,
+      "strikeRate": 175.54
+    }
+  },
+  {
+    "id": "p072",
+    "name": "Quinton de Kock",
+    "role": "WK",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p072.jpg",
+    "stats": {
+      "matches": 107,
+      "runs": 3157,
+      "average": 31.26,
+      "strikeRate": 134.23
+    }
+  },
+  {
+    "id": "p073",
+    "name": "Jitesh Sharma",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "WK1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p073.jpg",
+    "stats": {
+      "matches": 40,
+      "runs": 730,
+      "average": 22.81,
+      "strikeRate": 151.14
+    }
+  },
+  {
+    "id": "p074",
+    "name": "Rahmanullah Gurbaz",
+    "role": "WK",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p074.svg",
+    "stats": {
+      "matches": 14,
+      "runs": 289,
+      "average": 20.64,
+      "strikeRate": 133.8
+    }
+  },
+  {
+    "id": "p075",
+    "name": "Nicholas Pooran",
+    "role": "WK",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p075.svg",
+    "stats": {
+      "matches": 76,
+      "runs": 1769,
+      "average": 32.16,
+      "strikeRate": 162.29
+    }
+  },
+  {
+    "id": "p076",
+    "name": "Heinrich Klaasen",
+    "role": "WK",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p076.svg",
+    "stats": {
+      "matches": 35,
+      "runs": 993,
+      "average": 38.19,
+      "strikeRate": 168.31
+    }
+  },
+  {
+    "id": "p077",
+    "name": "MS Dhoni",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "WK1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p077.jpg",
+    "stats": {
+      "matches": 264,
+      "runs": 5243,
+      "average": 39.13,
+      "strikeRate": 137.54,
+      "note": "5-time IPL champion captain"
+    }
+  },
+  {
+    "id": "p078",
+    "name": "Dhruv Jurel",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "WK2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p078.jpg",
+    "stats": {
+      "matches": 27,
+      "runs": 347,
+      "average": 23.13,
+      "strikeRate": 151.53
+    }
+  },
+  {
+    "id": "p079",
+    "name": "Jonny Bairstow",
+    "role": "WK",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p079.jpg",
+    "stats": {
+      "matches": 50,
+      "runs": 1589,
+      "average": 34.54,
+      "strikeRate": 144.45
+    }
+  },
+  {
+    "id": "p080",
+    "name": "Josh Inglis",
+    "role": "WK",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "WK2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p080.jpg",
+    "stats": {
+      "matches": 10,
+      "runs": 245,
+      "average": 27.22,
+      "strikeRate": 152.17
+    }
+  },
+  {
+    "id": "p081",
+    "name": "Ryan Rickelton",
+    "role": "WK",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 100,
+    "set": "WK2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p081.jpg",
+    "stats": {
+      "matches": 8,
+      "runs": 210,
+      "average": 26.25,
+      "strikeRate": 142.86
+    }
+  },
+  {
+    "id": "p082",
+    "name": "Alex Carey",
+    "role": "WK",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 100,
+    "set": "WK2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p082.jpg",
+    "stats": {
+      "matches": 3,
+      "runs": 32,
+      "average": 16,
+      "strikeRate": 110.34
+    }
+  },
+  {
+    "id": "p083",
+    "name": "Shai Hope",
+    "role": "WK",
+    "country": "West Indies",
+    "isOverseas": true,
+    "basePrice": 125,
+    "set": "WK2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p083.jpg",
+    "stats": {
+      "matches": 9,
+      "runs": 183,
+      "average": 22.88,
+      "strikeRate": 150
+    }
+  },
+  {
+    "id": "p084",
+    "name": "KS Bharat",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "WK2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p084.svg",
+    "stats": {
+      "matches": 10,
+      "runs": 199,
+      "average": 28.43,
+      "strikeRate": 122.09
+    }
+  },
+  {
+    "id": "p085",
+    "name": "Anuj Rawat",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "WK2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p085.svg",
+    "stats": {
+      "matches": 24,
+      "runs": 318,
+      "average": 21.2,
+      "strikeRate": 119.55
+    }
+  },
+  {
+    "id": "p086",
+    "name": "Prabhsimran Singh",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "WK2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p086.jpg",
+    "stats": {
+      "matches": 34,
+      "runs": 756,
+      "average": 22.24,
+      "strikeRate": 146.23
+    }
+  },
+  {
+    "id": "p087",
+    "name": "Trent Boult",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p087.jpg",
+    "stats": {
+      "matches": 104,
+      "wickets": 121,
+      "economy": 8.29,
+      "best": "4/18"
+    }
+  },
+  {
+    "id": "p088",
+    "name": "Josh Hazlewood",
+    "role": "BOWL",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p088.jpg",
+    "stats": {
+      "matches": 27,
+      "wickets": 35,
+      "economy": 8.06,
+      "best": "4/25"
+    }
+  },
+  {
+    "id": "p089",
+    "name": "Jofra Archer",
+    "role": "BOWL",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p089.svg",
+    "stats": {
+      "matches": 40,
+      "wickets": 48,
+      "economy": 7.44,
+      "best": "3/15"
+    }
+  },
+  {
+    "id": "p090",
+    "name": "T Natarajan",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p090.jpg",
+    "stats": {
+      "matches": 61,
+      "wickets": 67,
+      "economy": 8.84,
+      "best": "4/19"
+    }
+  },
+  {
+    "id": "p091",
+    "name": "Avesh Khan",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p091.svg",
+    "stats": {
+      "matches": 63,
+      "wickets": 74,
+      "economy": 8.91,
+      "best": "4/24"
+    }
+  },
+  {
+    "id": "p092",
+    "name": "Prasidh Krishna",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p092.jpg",
+    "stats": {
+      "matches": 51,
+      "wickets": 49,
+      "economy": 8.92,
+      "best": "4/30"
+    }
+  },
+  {
+    "id": "p093",
+    "name": "Khaleel Ahmed",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p093.jpg",
+    "stats": {
+      "matches": 57,
+      "wickets": 74,
+      "economy": 8.85,
+      "best": "3/21"
+    }
+  },
+  {
+    "id": "p094",
+    "name": "Anrich Nortje",
+    "role": "BOWL",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p094.svg",
+    "stats": {
+      "matches": 46,
+      "wickets": 60,
+      "economy": 8.96,
+      "best": "3/33"
+    }
+  },
+  {
+    "id": "p095",
+    "name": "Deepak Chahar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p095.jpg",
+    "stats": {
+      "matches": 81,
+      "wickets": 77,
+      "economy": 7.98,
+      "best": "4/13"
+    }
+  },
+  {
+    "id": "p096",
+    "name": "Bhuvneshwar Kumar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p096.jpg",
+    "stats": {
+      "matches": 176,
+      "wickets": 181,
+      "economy": 7.56,
+      "best": "5/19"
+    }
+  },
+  {
+    "id": "p097",
+    "name": "Mukesh Kumar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p097.svg",
+    "stats": {
+      "matches": 20,
+      "wickets": 24,
+      "economy": 9.81,
+      "best": "3/14"
+    }
+  },
+  {
+    "id": "p098",
+    "name": "Matheesha Pathirana",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p098.svg",
+    "stats": {
+      "matches": 20,
+      "wickets": 34,
+      "economy": 7.88,
+      "best": "4/28"
+    }
+  },
+  {
+    "id": "p099",
+    "name": "Mayank Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "FA1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p099.jpg",
+    "stats": {
+      "matches": 4,
+      "wickets": 7,
+      "economy": 6.99,
+      "best": "3/14"
+    }
+  },
+  {
+    "id": "p100",
+    "name": "Gerald Coetzee",
+    "role": "BOWL",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 125,
+    "set": "FA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p100.jpg",
+    "stats": {
+      "matches": 10,
+      "wickets": 13,
+      "economy": 10.18,
+      "best": "4/32"
+    }
+  },
+  {
+    "id": "p101",
+    "name": "Lockie Ferguson",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p101.jpg",
+    "stats": {
+      "matches": 45,
+      "wickets": 46,
+      "economy": 8.95,
+      "best": "4/28"
+    }
+  },
+  {
+    "id": "p102",
+    "name": "Mark Wood",
+    "role": "BOWL",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p102.jpg",
+    "stats": {
+      "matches": 5,
+      "wickets": 11,
+      "economy": 8.4,
+      "best": "5/14"
+    }
+  },
+  {
+    "id": "p103",
+    "name": "Akash Deep",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p103.jpg",
+    "stats": {
+      "matches": 8,
+      "wickets": 7,
+      "economy": 11.46,
+      "best": "3/45"
+    }
+  },
+  {
+    "id": "p104",
+    "name": "Umesh Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p104.jpg",
+    "stats": {
+      "matches": 148,
+      "wickets": 144,
+      "economy": 8.45,
+      "best": "4/23"
+    }
+  },
+  {
+    "id": "p105",
+    "name": "Ishant Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p105.jpg",
+    "stats": {
+      "matches": 110,
+      "wickets": 92,
+      "economy": 8.21,
+      "best": "5/12"
+    }
+  },
+  {
+    "id": "p106",
+    "name": "Nuwan Thushara",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "isOverseas": true,
+    "basePrice": 75,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p106.svg",
+    "stats": {
+      "matches": 7,
+      "wickets": 8,
+      "economy": 9.88,
+      "best": "3/28"
+    }
+  },
+  {
+    "id": "p107",
+    "name": "Spencer Johnson",
+    "role": "BOWL",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "FA2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p107.svg",
+    "stats": {
+      "matches": 5,
+      "wickets": 4,
+      "economy": 9.44,
+      "best": "2/25"
+    }
+  },
+  {
+    "id": "p108",
+    "name": "Naveen-ul-Haq",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p108.svg",
+    "stats": {
+      "matches": 18,
+      "wickets": 25,
+      "economy": 9.16,
+      "best": "4/38"
+    }
+  },
+  {
+    "id": "p109",
+    "name": "Fazalhaq Farooqi",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p109.jpg",
+    "stats": {
+      "matches": 7,
+      "wickets": 6,
+      "economy": 8.85,
+      "best": "2/30"
+    }
+  },
+  {
+    "id": "p110",
+    "name": "Mustafizur Rahman",
+    "role": "BOWL",
+    "country": "Bangladesh",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "FA2",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p110.jpg",
+    "stats": {
+      "matches": 57,
+      "wickets": 61,
+      "economy": 8.14,
+      "best": "4/29"
+    }
+  },
+  {
+    "id": "p111",
+    "name": "Harshit Rana",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 150,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p111.svg",
+    "stats": {
+      "matches": 21,
+      "wickets": 25,
+      "economy": 9.05,
+      "best": "3/24"
+    }
+  },
+  {
+    "id": "p112",
+    "name": "Sandeep Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "FA2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p112.svg",
+    "stats": {
+      "matches": 127,
+      "wickets": 137,
+      "economy": 7.89,
+      "best": "5/18"
+    }
+  },
+  {
+    "id": "p113",
+    "name": "Kuldeep Yadav",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p113.jpg",
+    "stats": {
+      "matches": 84,
+      "wickets": 87,
+      "economy": 8.21,
+      "best": "4/14"
+    }
+  },
+  {
+    "id": "p114",
+    "name": "Varun Chakaravarthy",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p114.svg",
+    "stats": {
+      "matches": 71,
+      "wickets": 83,
+      "economy": 7.56,
+      "best": "5/20"
+    }
+  },
+  {
+    "id": "p115",
+    "name": "Ravi Bishnoi",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p115.svg",
+    "stats": {
+      "matches": 66,
+      "wickets": 63,
+      "economy": 7.82,
+      "best": "3/24"
+    }
+  },
+  {
+    "id": "p116",
+    "name": "Noor Ahmad",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p116.svg",
+    "stats": {
+      "matches": 23,
+      "wickets": 24,
+      "economy": 8.04,
+      "best": "3/37"
+    }
+  },
+  {
+    "id": "p117",
+    "name": "Wanindu Hasaranga",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p117.jpg",
+    "stats": {
+      "matches": 26,
+      "wickets": 35,
+      "economy": 8.13,
+      "best": "5/18"
+    }
+  },
+  {
+    "id": "p118",
+    "name": "Maheesh Theekshana",
+    "role": "BOWL",
+    "country": "Sri Lanka",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p118.jpg",
+    "stats": {
+      "matches": 27,
+      "wickets": 25,
+      "economy": 7.66,
+      "best": "4/33"
+    }
+  },
+  {
+    "id": "p119",
+    "name": "Adam Zampa",
+    "role": "BOWL",
+    "country": "Australia",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p119.jpg",
+    "stats": {
+      "matches": 20,
+      "wickets": 29,
+      "economy": 8.17,
+      "best": "6/19"
+    }
+  },
+  {
+    "id": "p120",
+    "name": "Rahul Chahar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "SP1",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p120.jpg",
+    "stats": {
+      "matches": 78,
+      "wickets": 75,
+      "economy": 7.72,
+      "best": "4/27"
+    }
+  },
+  {
+    "id": "p121",
+    "name": "Adil Rashid",
+    "role": "BOWL",
+    "country": "England",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP1",
+    "auctionType": "MINI",
+    "imageUrl": "/players/p121.jpg",
+    "stats": {
+      "matches": 3,
+      "wickets": 2,
+      "economy": 9.2,
+      "best": "2/23"
+    }
+  },
+  {
+    "id": "p122",
+    "name": "R Sai Kishore",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p122.jpg",
+    "stats": {
+      "matches": 10,
+      "wickets": 13,
+      "economy": 8.3,
+      "best": "4/33"
+    }
+  },
+  {
+    "id": "p123",
+    "name": "Keshav Maharaj",
+    "role": "BOWL",
+    "country": "South Africa",
+    "isOverseas": true,
+    "basePrice": 75,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p123.jpg",
+    "stats": {
+      "matches": 2,
+      "wickets": 2,
+      "economy": 8.5,
+      "best": "2/25"
+    }
+  },
+  {
+    "id": "p124",
+    "name": "Mujeeb Ur Rahman",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 150,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p124.jpg",
+    "stats": {
+      "matches": 19,
+      "wickets": 19,
+      "economy": 8.18,
+      "best": "3/27"
+    }
+  },
+  {
+    "id": "p125",
+    "name": "Mitchell Santner",
+    "role": "BOWL",
+    "country": "New Zealand",
+    "isOverseas": true,
+    "basePrice": 200,
+    "set": "SP2",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p125.jpg",
+    "stats": {
+      "matches": 18,
+      "wickets": 15,
+      "economy": 6.92,
+      "best": "2/21"
+    }
+  },
+  {
+    "id": "p126",
+    "name": "Allah Ghazanfar",
+    "role": "BOWL",
+    "country": "Afghanistan",
+    "isOverseas": true,
+    "basePrice": 75,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p126.jpg",
+    "stats": {
+      "matches": 0,
+      "wickets": 0,
+      "note": "Mystery spinner prodigy"
+    }
+  },
+  {
+    "id": "p127",
+    "name": "Piyush Chawla",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p127.jpg",
+    "stats": {
+      "matches": 192,
+      "wickets": 192,
+      "economy": 7.96,
+      "best": "4/17"
+    }
+  },
+  {
+    "id": "p128",
+    "name": "Amit Mishra",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p128.jpg",
+    "stats": {
+      "matches": 162,
+      "wickets": 174,
+      "economy": 7.38,
+      "best": "5/17"
+    }
+  },
+  {
+    "id": "p129",
+    "name": "Mayank Markande",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p129.svg",
+    "stats": {
+      "matches": 37,
+      "wickets": 37,
+      "economy": 8.95,
+      "best": "4/23"
+    }
+  },
+  {
+    "id": "p130",
+    "name": "Karn Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "SP2",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p130.jpg",
+    "stats": {
+      "matches": 84,
+      "wickets": 76,
+      "economy": 8.43,
+      "best": "4/16"
+    }
+  },
+  {
+    "id": "p131",
+    "name": "Angkrish Raghuvanshi",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p131.jpg",
+    "stats": {
+      "matches": 10,
+      "runs": 163,
+      "strikeRate": 155.24
+    }
+  },
+  {
+    "id": "p132",
+    "name": "Nehal Wadhera",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p132.svg",
+    "stats": {
+      "matches": 20,
+      "runs": 350,
+      "strikeRate": 140
+    }
+  },
+  {
+    "id": "p133",
+    "name": "Sameer Rizvi",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p133.jpg",
+    "stats": {
+      "matches": 8,
+      "runs": 51,
+      "strikeRate": 118.6
+    }
+  },
+  {
+    "id": "p134",
+    "name": "Abhinav Manohar",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p134.jpg",
+    "stats": {
+      "matches": 19,
+      "runs": 231,
+      "strikeRate": 132.76
+    }
+  },
+  {
+    "id": "p135",
+    "name": "Priyansh Arya",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p135.png",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "Explosive Delhi T20 opener"
+    }
+  },
+  {
+    "id": "p136",
+    "name": "Shashank Singh",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p136.svg",
+    "stats": {
+      "matches": 24,
+      "runs": 423,
+      "strikeRate": 164.59
+    }
+  },
+  {
+    "id": "p137",
+    "name": "Ayush Badoni",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p137.png",
+    "stats": {
+      "matches": 42,
+      "runs": 634,
+      "strikeRate": 134.04
+    }
+  },
+  {
+    "id": "p138",
+    "name": "Shaik Rasheed",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p138.svg",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "U19 World Cup vice-captain"
+    }
+  },
+  {
+    "id": "p139",
+    "name": "Atharva Taide",
+    "role": "BAT",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UBA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p139.svg",
+    "stats": {
+      "matches": 9,
+      "runs": 247,
+      "strikeRate": 143.6
+    }
+  },
+  {
+    "id": "p140",
+    "name": "Ashutosh Sharma",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p140.svg",
+    "stats": {
+      "matches": 11,
+      "runs": 189,
+      "strikeRate": 167.26
+    }
+  },
+  {
+    "id": "p141",
+    "name": "Naman Dhir",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p141.svg",
+    "stats": {
+      "matches": 7,
+      "runs": 140,
+      "strikeRate": 177.22
+    }
+  },
+  {
+    "id": "p142",
+    "name": "Shahrukh Khan",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p142.jpg",
+    "stats": {
+      "matches": 40,
+      "runs": 553,
+      "strikeRate": 141.79
+    }
+  },
+  {
+    "id": "p143",
+    "name": "Abdul Samad",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p143.png",
+    "stats": {
+      "matches": 50,
+      "runs": 577,
+      "strikeRate": 146.08
+    }
+  },
+  {
+    "id": "p144",
+    "name": "Nishant Sindhu",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p144.png",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "Left-arm spin all-rounder"
+    }
+  },
+  {
+    "id": "p145",
+    "name": "Vipraj Nigam",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p145.png",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "Wrist-spin & lower-order hitter"
+    }
+  },
+  {
+    "id": "p146",
+    "name": "Swapnil Singh",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p146.svg",
+    "stats": {
+      "matches": 14,
+      "runs": 51,
+      "wickets": 7,
+      "economy": 8.6
+    }
+  },
+  {
+    "id": "p147",
+    "name": "Ramandeep Singh",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p147.svg",
+    "stats": {
+      "matches": 20,
+      "runs": 170,
+      "strikeRate": 170,
+      "wickets": 6
+    }
+  },
+  {
+    "id": "p148",
+    "name": "Nitish Kumar Reddy",
+    "role": "AR",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 100,
+    "set": "UAL",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p148.jpg",
+    "stats": {
+      "matches": 15,
+      "runs": 303,
+      "strikeRate": 142.92,
+      "wickets": 3
+    }
+  },
+  {
+    "id": "p149",
+    "name": "Kumar Kushagra",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UWK",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p149.jpg",
+    "stats": {
+      "matches": 4,
+      "runs": 3,
+      "strikeRate": 42.86
+    }
+  },
+  {
+    "id": "p150",
+    "name": "Robin Minz",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UWK",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p150.jpg",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "Hard-hitting Jharkhand keeper"
+    }
+  },
+  {
+    "id": "p151",
+    "name": "Vishnu Vinod",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UWK",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p151.svg",
+    "stats": {
+      "matches": 6,
+      "runs": 56,
+      "strikeRate": 121.74
+    }
+  },
+  {
+    "id": "p152",
+    "name": "Aryan Juyal",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UWK",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p152.svg",
+    "stats": {
+      "matches": 0,
+      "runs": 0,
+      "note": "UP domestic opener & keeper"
+    }
+  },
+  {
+    "id": "p153",
+    "name": "Abishek Porel",
+    "role": "WK",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UWK",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p153.svg",
+    "stats": {
+      "matches": 18,
+      "runs": 360,
+      "strikeRate": 150
+    }
+  },
+  {
+    "id": "p154",
+    "name": "Rasikh Salam",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "BOTH",
+    "imageUrl": "/players/p154.jpg",
+    "stats": {
+      "matches": 11,
+      "wickets": 10,
+      "economy": 10.22
+    }
+  },
+  {
+    "id": "p155",
+    "name": "Vaibhav Arora",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p155.jpg",
+    "stats": {
+      "matches": 22,
+      "wickets": 20,
+      "economy": 9.09
+    }
+  },
+  {
+    "id": "p156",
+    "name": "Yash Dayal",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 75,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p156.svg",
+    "stats": {
+      "matches": 28,
+      "wickets": 28,
+      "economy": 9.48
+    }
+  },
+  {
+    "id": "p157",
+    "name": "Simarjeet Singh",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p157.jpg",
+    "stats": {
+      "matches": 10,
+      "wickets": 9,
+      "economy": 8.63
+    }
+  },
+  {
+    "id": "p158",
+    "name": "Vyshak Vijaykumar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p158.jpg",
+    "stats": {
+      "matches": 11,
+      "wickets": 13,
+      "economy": 9.95
+    }
+  },
+  {
+    "id": "p159",
+    "name": "Akash Madhwal",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p159.svg",
+    "stats": {
+      "matches": 13,
+      "wickets": 19,
+      "economy": 9.65,
+      "best": "5/5"
+    }
+  },
+  {
+    "id": "p160",
+    "name": "Mohsin Khan",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 50,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p160.svg",
+    "stats": {
+      "matches": 24,
+      "wickets": 27,
+      "economy": 8.51
+    }
+  },
+  {
+    "id": "p161",
+    "name": "Anshul Kamboj",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "UFA",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p161.jpg",
+    "stats": {
+      "matches": 3,
+      "wickets": 2,
+      "economy": 11.4
+    }
+  },
+  {
+    "id": "p162",
+    "name": "Suyash Sharma",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "USP",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p162.svg",
+    "stats": {
+      "matches": 13,
+      "wickets": 10,
+      "economy": 8.43
+    }
+  },
+  {
+    "id": "p163",
+    "name": "Manav Suthar",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "USP",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p163.jpg",
+    "stats": {
+      "matches": 1,
+      "wickets": 0,
+      "economy": 13
+    }
+  },
+  {
+    "id": "p164",
+    "name": "Kumar Kartikeya",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "USP",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p164.svg",
+    "stats": {
+      "matches": 12,
+      "wickets": 10,
+      "economy": 8.48
+    }
+  },
+  {
+    "id": "p165",
+    "name": "M Siddharth",
+    "role": "BOWL",
+    "country": "India",
+    "isOverseas": false,
+    "basePrice": 30,
+    "set": "USP",
+    "auctionType": "MEGA",
+    "imageUrl": "/players/p165.svg",
+    "stats": {
+      "matches": 3,
+      "wickets": 1,
+      "economy": 7.89
+    }
+  }
+]

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="M Siddharth">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#A47148"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="280" fill="url(#bg)"/>
+  <circle cx="120" cy="88" r="78" fill="#60A5FA" opacity="0.12"/>
+  <!-- Shoulders / Jersey -->
+  <path d="M24,280 C28,212 68,184 120,184 C172,184 212,212 216,280 Z" fill="#1D4ED8" stroke="#F97316" stroke-width="4"/>
+  <path d="M92,186 L120,214 L148,186" fill="none" stroke="#F97316" stroke-width="5" stroke-linecap="round"/>
+  <!-- Neck -->
+  <rect x="103" y="148" width="34" height="42" rx="12" fill="url(#skin)"/>
+  <!-- Head -->
+  <ellipse cx="120" cy="112" rx="40" ry="48" fill="url(#skin)"/>
+  <!-- Hair / Cricket Cap -->
+  <path d="M78,98 C80,62 160,62 162,98 C150,86 90,86 78,98 Z" fill="#1D4ED8"/>
+  <path d="M74,95 Q120,82 172,102 L152,106 Q116,94 74,95 Z" fill="#F97316"/>
+  <!-- Eyes & Brow -->
+  <circle cx="104" cy="112" r="3.2" fill="#1E293B"/>
+  <circle cx="136" cy="112" r="3.2" fill="#1E293B"/>
+  <path d="M108,134 Q120,141 132,134" fill="none" stroke="#6B3F24" stroke-width="3" stroke-linecap="round"/>
+  <!-- Country / Role Tag -->
+  <rect x="20" y="238" width="200" height="28" rx="8" fill="rgba(9,13,22,0.78)" stroke="#F97316" stroke-width="1.5"/>
+  <text x="120" y="257" text-anchor="middle" fill="#F8FAFC" font-family="system-ui,sans-serif" font-size="13" font-weight="800">M SIDDHARTH</text>
+</svg>
